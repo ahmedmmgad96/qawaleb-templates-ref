@@ -1,0 +1,2222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelia House — Private Residences on the River</title>
+    <meta
+      name="description"
+      content="Aurelia House — three quiet towers above the river. Private residences, a 25-metre pool, a 2.4-acre park and hotel-grade service. Book a private viewing."
+    />
+    <meta property="og:title" content="Aurelia House — Private Residences" />
+    <meta
+      property="og:description"
+      content="For those who measure wealth in calm mornings."
+    />
+    <meta property="og:image" content="assets/img/hero.jpg" />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0a08'/%3E%3Cpath d='M9 25V14l7-6 7 6v11h-4.5v-7h-5v7z' fill='none' stroke='%23c8a15f' stroke-width='1.6'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="is-locked">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- custom cursor -->
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true">
+      <span class="cursor-label"></span>
+    </div>
+
+    <!-- ======================= PRELOADER ======================= -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <div class="preloader__word">
+        <span>A</span><span>U</span><span>R</span><span>E</span><span>L</span
+        ><span>I</span><span>A</span>
+      </div>
+      <div class="preloader__bar"><i id="preloaderBar"></i></div>
+      <div class="preloader__count" id="preloaderCount">0</div>
+      <p class="preloader__tag">Private residences<br />on the river</p>
+    </div>
+
+    <!-- ======================= HEADER ======================= -->
+    <header class="header" id="header">
+      <div class="container header__row">
+        <a class="brand" href="#top" aria-label="Aurelia House — home">
+          <svg
+            class="brand__mark"
+            viewBox="0 0 32 32"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M6 27V14L16 5l10 9v13h-6.5v-9h-7v9H6Z"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+          </svg>
+          <span class="brand__text">Aurelia<b>&nbsp;House</b></span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#location">Location</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#fitness">Club</a>
+          <a href="#residences">Residences</a>
+          <a href="#penthouses">Penthouses</a>
+        </nav>
+
+        <div class="header__right">
+          <a class="header__phone" href="tel:+12125550147">+1 212 555 0147</a>
+          <a class="btn header__btn" href="#contact"
+            ><span>Request a tour</span></a
+          >
+          <button
+            class="burger"
+            id="burger"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="menu"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ======================= FULLSCREEN MENU ======================= -->
+    <div class="menu" id="menu" aria-hidden="true">
+      <nav class="menu__nav" aria-label="Menu">
+        <a href="#about" style="transition-delay: 0.35s"
+          ><i>01</i>About the house</a
+        >
+        <a href="#location" style="transition-delay: 0.41s"
+          ><i>02</i>Location</a
+        >
+        <a href="#architecture" style="transition-delay: 0.47s"
+          ><i>03</i>Architecture</a
+        >
+        <a href="#gallery" style="transition-delay: 0.53s"><i>04</i>Gallery</a>
+        <a href="#fitness" style="transition-delay: 0.59s"
+          ><i>05</i>Fitness club</a
+        >
+        <a href="#park" style="transition-delay: 0.65s"><i>06</i>The park</a>
+        <a href="#residences" style="transition-delay: 0.71s"
+          ><i>07</i>Residences</a
+        >
+        <a href="#penthouses" style="transition-delay: 0.77s"
+          ><i>08</i>Penthouses</a
+        >
+        <a href="#contact" style="transition-delay: 0.83s"
+          ><i>09</i>Book a viewing</a
+        >
+      </nav>
+      <div class="menu__aside">
+        <div>
+          <h4>Sales studio</h4>
+          <a href="tel:+12125550147">+1 212 555 0147</a>
+        </div>
+        <div>
+          <h4>Write to us</h4>
+          <a href="mailto:hello@aurelia.house">hello@aurelia.house</a>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <p>
+            1 Riverside Quay — daily, 9:00 to 21:00.<br />The coffee is on us.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <main id="main">
+      <span id="top"></span>
+
+      <!-- ======================= HERO ======================= -->
+      <section class="hero" id="hero">
+        <div class="hero__bg" data-plx="0.14">
+          <img
+            src="assets/img/hero.jpg"
+            alt="Three Aurelia House towers at dusk, windows glowing warm gold"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero__cloud hero__cloud--a" aria-hidden="true"></div>
+        <div class="hero__cloud hero__cloud--b" aria-hidden="true"></div>
+
+        <div class="hero__ghost" aria-hidden="true">
+          <span>The Art of Living</span><span>The Art of Living</span>
+          <span>The Art of Living</span><span>The Art of Living</span>
+        </div>
+
+        <div class="container hero__content">
+          <p class="kicker hero__kicker" data-reveal>
+            Private residences on the river
+          </p>
+          <h1 class="hero__title" data-split>
+            <span class="rl"><span class="rl-in">Aurelia House —</span></span>
+            <span class="rl"
+              ><span class="rl-in">a home above <em>the noise</em></span></span
+            >
+          </h1>
+          <div class="hero__row">
+            <p class="hero__sub" data-reveal data-delay="150">
+              Three quiet towers, twenty-one floors of measured calm. For those
+              who measure wealth in unhurried mornings.
+            </p>
+            <a class="btn" href="#about" data-reveal data-delay="280">
+              <span>Discover the project</span>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M5 12h14m0 0-6-6m6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__foot">
+          <div class="container">
+            <span>Riverside district</span>
+            <span class="scroll-hint">Scroll to begin <i></i></span>
+            <span>Studios — penthouses</span>
+            <span>Completion Q4 2027</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= ABOUT ======================= -->
+      <section class="section sheet" id="about">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>The philosophy</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"><span class="rl-in">Life beyond</span></span>
+                <span class="rl"
+                  ><span class="rl-in"><em>the blueprint</em></span></span
+                >
+              </h2>
+            </div>
+            <p class="lead" data-reveal>
+              We drew Aurelia House the way you'd set a table for people you
+              love: nothing loud, everything considered. A place that works
+              quietly so you don't have to.
+            </p>
+          </div>
+
+          <div class="about__grid">
+            <figure class="media-frame about__media" data-plx-img>
+              <img
+                src="assets/img/about.jpg"
+                alt="The private courtyard of Aurelia House at golden hour"
+                loading="lazy"
+              />
+            </figure>
+
+            <div>
+              <p class="lead" data-reveal>
+                Aurelia House is not a landmark begging for attention. It is
+                three composed towers of bronze and warm stone, a courtyard that
+                smells of linden in June, and a lobby where the concierge learns
+                your name before you finish signing.
+              </p>
+              <p class="lead" data-reveal style="margin-top: 22px">
+                We kept the palette quiet — stone, brass, glass — and spent the
+                budget where it matters: silence between walls, light in the
+                right corners, doors that close like a good car.
+              </p>
+
+              <div class="about__actions">
+                <a
+                  class="action-card"
+                  href="#video-modal"
+                  data-modal="video"
+                  data-cursor="Play"
+                  data-reveal
+                >
+                  <span class="action-card__icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.5v13l11-6.5-11-6.5Z" />
+                    </svg>
+                  </span>
+                  <span>
+                    <h3>About the project</h3>
+                    <p>
+                      Watch the three-minute film — the architects, the river,
+                      the reasoning.
+                    </p>
+                  </span>
+                  <svg
+                    class="action-card__arrow"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  >
+                    <path d="M7 17 17 7m0 0H8m9 0v9" />
+                  </svg>
+                </a>
+
+                <a
+                  class="action-card"
+                  href="#offers-modal"
+                  data-modal="offers"
+                  data-reveal
+                  data-delay="120"
+                >
+                  <span class="action-card__icon">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                    >
+                      <path
+                        d="M12 3v18m6-15H9.5a2.5 2.5 0 0 0 0 5h5a2.5 2.5 0 0 1 0 5H6"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <h3>Payment plans</h3>
+                    <p>
+                      0% instalments, partner-bank mortgages and seasonal offers
+                      worth asking about.
+                    </p>
+                  </span>
+                  <svg
+                    class="action-card__arrow"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  >
+                    <path d="M7 17 17 7m0 0H8m9 0v9" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= LOCATION ======================= -->
+      <section class="section sheet" id="location">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>Location</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">An address that</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in">speaks <em>first</em></span></span
+                >
+              </h2>
+            </div>
+          </div>
+
+          <figure class="location-hero" data-reveal>
+            <img
+              src="assets/img/location-hero.jpg"
+              alt="The capital's skyline and river seen from the upper floors"
+              data-plx="0.1"
+              loading="lazy"
+            />
+            <figcaption class="location-hero__caption">
+              <p class="lead">
+                The skyline steps back, the river takes over. From the twelfth
+                floor the city looks like something arranged for you — bridges
+                strung with light, the theatre district turning gold at seven.
+              </p>
+              <span class="frac" aria-label="2 minutes to the embankment"
+                ><b>2</b><span>min to<br />the water</span></span
+              >
+            </figcaption>
+          </figure>
+
+          <div class="loc-cards" data-reveal>
+            <article class="loc-card" data-cursor="View">
+              <span class="loc-card__idx">01</span>
+              <img
+                src="assets/img/loc-park.jpg"
+                alt="Lantern-lit walking park in the evening"
+                loading="lazy"
+              />
+              <h3>Riverside park<small>across the gate</small></h3>
+            </article>
+            <article class="loc-card" data-cursor="View">
+              <span class="loc-card__idx">02</span>
+              <img
+                src="assets/img/loc-school.jpg"
+                alt="The Lyceum school building at dusk"
+                loading="lazy"
+              />
+              <h3>The Lyceum<small>4 min walk</small></h3>
+            </article>
+            <article class="loc-card" data-cursor="View">
+              <span class="loc-card__idx">03</span>
+              <img
+                src="assets/img/loc-sport.jpg"
+                alt="Sports club with glowing glass facade"
+                loading="lazy"
+              />
+              <h3>Sports club<small>6 min walk</small></h3>
+            </article>
+            <article class="loc-card" data-cursor="View">
+              <span class="loc-card__idx">04</span>
+              <img
+                src="assets/img/loc-river.jpg"
+                alt="The embankment promenade at dusk"
+                loading="lazy"
+              />
+              <h3>Marina promenade<small>2 min walk</small></h3>
+            </article>
+            <article class="loc-card" data-cursor="View">
+              <span class="loc-card__idx">05</span>
+              <img
+                src="assets/img/loc-dining.jpg"
+                alt="Restaurant terraces on the dining row"
+                loading="lazy"
+              />
+              <h3>Restaurant row<small>8 min walk</small></h3>
+            </article>
+          </div>
+
+          <div class="map" data-reveal>
+            <svg
+              viewBox="0 0 1200 560"
+              role="img"
+              aria-label="Stylised map of the district around Aurelia House"
+            >
+              <defs>
+                <linearGradient id="river" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#2e3a4a" stop-opacity=".8" />
+                  <stop offset="1" stop-color="#1a2230" stop-opacity=".9" />
+                </linearGradient>
+              </defs>
+              <rect width="1200" height="560" fill="none" />
+              <!-- river -->
+              <path
+                d="M0 430 Q 240 380 420 420 T 830 400 T 1200 330 L1200 560 L0 560 Z"
+                fill="url(#river)"
+              />
+              <path
+                d="M0 430 Q 240 380 420 420 T 830 400 T 1200 330"
+                fill="none"
+                stroke="rgba(200,161,95,.5)"
+                stroke-width="1.5"
+              />
+              <!-- street grid -->
+              <g stroke="rgba(236,229,214,.09)" stroke-width="1">
+                <path
+                  d="M80 0 V560 M240 0 V400 M380 0 V380 M560 0 V560 M760 0 V560 M940 0 V560 M1080 0 V560"
+                />
+                <path d="M0 90 H1200 M0 190 H1200 M0 290 H1200" />
+              </g>
+              <!-- blocks -->
+              <g fill="rgba(236,229,214,.045)">
+                <rect x="100" y="110" width="110" height="60" rx="4" />
+                <rect x="260" y="210" width="100" height="60" rx="4" />
+                <rect x="580" y="110" width="140" height="60" rx="4" />
+                <rect x="780" y="210" width="120" height="60" rx="4" />
+                <rect x="960" y="110" width="100" height="60" rx="4" />
+                <rect x="420" y="110" width="120" height="60" rx="4" />
+              </g>
+              <!-- aurelia house -->
+              <g class="pin" transform="translate(600 330)" tabindex="0">
+                <circle class="pulse" r="14"></circle>
+                <circle class="core" r="7"></circle>
+                <text x="18" y="5">Aurelia House</text>
+              </g>
+              <g class="pin" transform="translate(430 330)" tabindex="0">
+                <circle class="pulse" r="12"></circle>
+                <circle class="core" r="6"></circle>
+                <text x="16" y="5">Riverside park</text>
+              </g>
+              <g class="pin" transform="translate(300 140)" tabindex="0">
+                <circle class="pulse" r="12"></circle>
+                <circle class="core" r="6"></circle>
+                <text x="16" y="5">The Lyceum</text>
+              </g>
+              <g class="pin" transform="translate(840 140)" tabindex="0">
+                <circle class="pulse" r="12"></circle>
+                <circle class="core" r="6"></circle>
+                <text x="16" y="5">Sports club</text>
+              </g>
+              <g class="pin" transform="translate(1010 250)" tabindex="0">
+                <circle class="pulse" r="12"></circle>
+                <circle class="core" r="6"></circle>
+                <text x="16" y="5">Restaurant row</text>
+              </g>
+              <g class="pin" transform="translate(650 430)" tabindex="0">
+                <circle class="pulse" r="12"></circle>
+                <circle class="core" r="6"></circle>
+                <text x="16" y="-8">Marina promenade</text>
+              </g>
+            </svg>
+            <div class="map__legend">
+              <span><b>The district, mapped.</b></span>
+              <span>River — 2 min</span>
+              <span>Theatre district — 7 min</span>
+              <span>Airport express — 25 min</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= STATEMENT ======================= -->
+      <section class="section sheet statement" id="statement">
+        <div class="container">
+          <p class="kicker" data-reveal>
+            Not three towers. Not a hotel. A home.
+          </p>
+          <h2 class="statement__big" data-split>
+            <span class="rl"><span class="rl-in">A world shaped</span></span>
+            <span class="rl"
+              ><span class="rl-in"><em>around you</em></span></span
+            >
+          </h2>
+          <p class="lead" data-reveal>
+            Aurelia House does the adapting. The lift arrives as you do, the
+            courtyard keeps the wind off in October, and the staff learn how you
+            take your coffee — then simply keep it coming.
+          </p>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee__inner">
+            <span>Calm is the true luxury</span><span>tower one</span
+            ><span>Stone · Brass · Glass</span> <span>tower two</span
+            ><span>Light, kept in the right corners</span
+            ><span>tower three</span> <span>Calm is the true luxury</span
+            ><span>tower one</span><span>Stone · Brass · Glass</span>
+            <span>tower two</span><span>Light, kept in the right corners</span
+            ><span>tower three</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= ARCHITECTURE ======================= -->
+      <section class="section sheet" id="architecture">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>Architecture</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">Old New York bones,</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in">a <em>quieter pulse</em></span></span
+                >
+              </h2>
+            </div>
+            <p class="lead" data-reveal>
+              Three towers in the manner of the great setback skyscrapers —
+              restraint outside, theatre inside. Sixty per cent of every facade
+              is glass; the other forty is the kind of stone that ages
+              handsomely.
+            </p>
+          </div>
+
+          <div class="arch__grid">
+            <figure class="media-frame arch__media" data-plx-img>
+              <img
+                src="assets/img/arch-facade.jpg"
+                alt="Facade detail: panoramic glazing and evening architectural lighting"
+                loading="lazy"
+              />
+            </figure>
+            <div class="arch__block">
+              <h3 data-reveal>
+                Panoramic glazing,<br />lighting that paints at dusk
+              </h3>
+              <p class="lead" data-reveal>
+                Floor-to-ceiling windows turn the skyline into your largest
+                room. After dark, warm linear lighting traces the towers'
+                vertical lines — the building glows rather than shines.
+              </p>
+            </div>
+          </div>
+
+          <div class="arch__grid" style="margin-top: clamp(60px, 7vw, 120px)">
+            <div class="arch__block">
+              <h3 data-reveal>Honest materials only</h3>
+              <p class="lead" data-reveal>
+                Veined stoneware underfoot, brushed brass at the handrail,
+                smoked glass where privacy belongs, crystal where celebration
+                does. Nothing pretending to be something else.
+              </p>
+              <div class="swatches" data-reveal>
+                <div class="swatch">
+                  <span class="swatch__tex tex-stone"></span
+                  ><span>Stoneware</span>
+                </div>
+                <div class="swatch">
+                  <span class="swatch__tex tex-brass"></span><span>Brass</span>
+                </div>
+                <div class="swatch">
+                  <span class="swatch__tex tex-glass"></span
+                  ><span>Smoked glass</span>
+                </div>
+                <div class="swatch">
+                  <span class="swatch__tex tex-crystal"></span
+                  ><span>Crystal</span>
+                </div>
+              </div>
+            </div>
+            <figure class="media-frame arch__media" data-plx-img>
+              <img
+                src="assets/img/arch-materials.jpg"
+                alt="Close study of the finishing materials: stone, brass, glass, crystal"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+
+          <div class="arch__duo">
+            <figure class="media-frame" data-plx-img>
+              <img
+                src="assets/img/lobby.jpg"
+                alt="Grand lobby with crystal waterfall chandelier"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="media-frame" data-plx-img>
+              <img
+                src="assets/img/pool.jpg"
+                alt="The 25-metre pool in low evening light"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+
+          <div class="arch__note" data-reveal>
+            <span class="frac"
+              ><b>60</b><span>% of each<br />facade is glass</span></span
+            >
+            <p>
+              Detail is the house's love language: the pattern in the porcelain,
+              the weight of a brass handle, the hush of a door that knows how to
+              close. You will stop noticing them — which is exactly the point.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= GALLERY ======================= -->
+      <section class="section sheet" id="gallery">
+        <div class="container">
+          <div class="section-head gallery__head">
+            <div>
+              <p class="kicker" data-reveal>Gallery</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">Eleven frames of</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in">an <em>ordinary evening</em></span></span
+                >
+              </h2>
+            </div>
+            <p class="small-note" data-reveal>
+              / 11 photographs — shot on site,<br />no renderings, no promises
+            </p>
+          </div>
+
+          <div class="mosaic" data-reveal>
+            <figure class="media-frame mosaic__a">
+              <img
+                src="assets/img/hero.jpg"
+                alt="The towers at dusk"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="media-frame mosaic__b">
+              <img src="assets/img/pool.jpg" alt="The pool" loading="lazy" />
+            </figure>
+            <figure class="media-frame mosaic__c">
+              <img
+                src="assets/img/courtyard.jpg"
+                alt="Courtyard hearth"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="media-frame mosaic__d">
+              <img
+                src="assets/img/lobby.jpg"
+                alt="The grand lobby"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="media-frame mosaic__e">
+              <img
+                src="assets/img/park-1.jpg"
+                alt="Maple alley in the private park"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="media-frame mosaic__f">
+              <img
+                src="assets/img/pent-terrace.jpg"
+                alt="Penthouse terrace above the city"
+                loading="lazy"
+              />
+              <button
+                class="btn-orbit"
+                data-modal="gallery"
+                data-cursor="View"
+                aria-label="Open gallery of 11 photographs"
+              >
+                <span>View</span>
+                <span class="orbit-sub">11 photos</span>
+              </button>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= DAILY SCHEDULE ======================= -->
+      <section class="section sheet schedule" id="schedule">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>A day in the house</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">Hours that keep</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in"><em>your rhythm</em></span></span
+                >
+              </h2>
+            </div>
+          </div>
+
+          <div
+            class="schedule__rail"
+            role="tablist"
+            aria-label="Time of day"
+            data-reveal
+          >
+            <button class="is-active" role="tab" aria-selected="true">
+              <i></i>06:30
+            </button>
+            <button role="tab" aria-selected="false"><i></i>09:00</button>
+            <button role="tab" aria-selected="false"><i></i>13:00</button>
+            <button role="tab" aria-selected="false"><i></i>19:00</button>
+            <button role="tab" aria-selected="false"><i></i>22:00</button>
+          </div>
+
+          <div class="schedule__stage">
+            <div class="schedule__media" data-reveal>
+              <span class="chip" id="scheduleChip">06:30</span>
+              <figure class="is-active">
+                <img
+                  src="assets/img/location-hero.jpg"
+                  alt="Dawn over the city from a panoramic window"
+                />
+              </figure>
+              <figure>
+                <img
+                  src="assets/img/yoga-dawn.jpg"
+                  alt="Open-air yoga on the terrace lawn at sunrise"
+                />
+              </figure>
+              <figure>
+                <img
+                  src="assets/img/cowork.jpg"
+                  alt="The residents' study in afternoon light"
+                />
+              </figure>
+              <figure>
+                <img
+                  src="assets/img/concierge.jpg"
+                  alt="The concierge desk in the evening"
+                />
+              </figure>
+              <figure>
+                <img
+                  src="assets/img/lobby.jpg"
+                  alt="Evening tea in the lobby lounge"
+                />
+              </figure>
+            </div>
+
+            <div class="schedule__slides" data-reveal>
+              <article class="schedule__slide is-active">
+                <h3>First light, kept for you</h3>
+                <p>
+                  The sun comes up over the east tower and the river flashes
+                  once, then settles. Panoramic glass means you don't watch the
+                  morning — you're in it.
+                </p>
+              </article>
+              <article class="schedule__slide">
+                <h3>Open air, slow start</h3>
+                <p>
+                  Yoga on the terrace lawn while the dew is still thinking about
+                  leaving. Soft light, an instructor who speaks quietly, and
+                  nowhere else you need to be.
+                </p>
+              </article>
+              <article class="schedule__slide">
+                <h3>The study holds its silence</h3>
+                <p>
+                  The residents' study at midday: deep chairs, fast fibre, a
+                  long table for the team call, and espresso that appears at the
+                  right moment.
+                </p>
+              </article>
+              <article class="schedule__slide">
+                <h3>Someone has handled it</h3>
+                <p>
+                  Parcels signed for, car brought around, table for four at
+                  eight. The concierge desk deals in finished business, not
+                  promises.
+                </p>
+              </article>
+              <article class="schedule__slide">
+                <h3>Tea, the unhurried kind</h3>
+                <p>
+                  The day closes in the lobby lounge: oolong, low lamplight, a
+                  book you finally finish. The city hums somewhere far below; up
+                  here it is politely asked to wait.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="schedule__progress" aria-hidden="true">
+            <i id="scheduleProgress"></i>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= LOBBY BANNER ======================= -->
+      <section class="sheet" style="padding: 0">
+        <div class="container" style="padding-block: clamp(80px, 9vw, 150px)">
+          <div class="banner" data-reveal>
+            <img
+              src="assets/img/lobby.jpg"
+              alt="The Aurelia House lobby: mirrors, dark stone and a crystal waterfall chandelier"
+              data-plx="0.09"
+              loading="lazy"
+            />
+            <div class="banner__content">
+              <div>
+                <p class="kicker" style="margin-bottom: 20px">The lobby</p>
+                <h2 class="title">The art<br />of <em>arrival</em></h2>
+              </div>
+              <p class="lead">
+                Two-metre mirrors, dark glossy stone, a chandelier that falls
+                like slow rain. Borrowed from the grand hotels — then made
+                quieter, because it is yours.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= ADVANTAGES ======================= -->
+      <section class="section sheet advantages" id="advantages">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>Five quiet advantages</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">Run like a hotel,</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in">kept like <em>a home</em></span></span
+                >
+              </h2>
+            </div>
+            <p class="small-note" data-reveal>Drag or swipe the cards</p>
+          </div>
+
+          <div
+            class="deck"
+            id="advantageDeck"
+            data-cursor="Drag"
+            aria-label="Advantages — swipe through five cards"
+          >
+            <article class="deck__card">
+              <img src="assets/img/lobby.jpg" alt="" />
+              <div class="deck__card-body">
+                <span class="frac"><b>01</b><span>/ 05</span></span>
+                <h3>The grand lobby</h3>
+                <p>
+                  Fifteen metres of calm between the street and your door:
+                  lounge chairs worth sinking into, a fireplace that is never
+                  ornamental, staff who look up when you walk in.
+                </p>
+              </div>
+            </article>
+            <article class="deck__card">
+              <img src="assets/img/concierge.jpg" alt="" />
+              <div class="deck__card-body">
+                <span class="frac"><b>02</b><span>/ 05</span></span>
+                <h3>Concierge, day and night</h3>
+                <p>
+                  Tickets, transfers, a plumber at midnight, a florist before
+                  eight. One call, one message — consider it done properly.
+                </p>
+              </div>
+            </article>
+            <article class="deck__card">
+              <img src="assets/img/kids.jpg" alt="" />
+              <div class="deck__card-body">
+                <span class="frac"><b>03</b><span>/ 05</span></span>
+                <h3>Children's atelier</h3>
+                <p>
+                  A room where four-year-olds plot masterpieces and
+                  nine-year-olds direct plays. Chalk, clay, costumes — and a
+                  teacher who genuinely likes the chaos.
+                </p>
+              </div>
+            </article>
+            <article class="deck__card">
+              <img src="assets/img/cowork.jpg" alt="" />
+              <div class="deck__card-body">
+                <span class="frac"><b>04</b><span>/ 05</span></span>
+                <h3>Residents' study</h3>
+                <p>
+                  Meeting rooms with the skyline in the frame. Bring the client
+                  — the room does half the convincing.
+                </p>
+              </div>
+            </article>
+            <article class="deck__card">
+              <img src="assets/img/courtyard.jpg" alt="" />
+              <div class="deck__card-body">
+                <span class="frac"><b>05</b><span>/ 05</span></span>
+                <h3>The courtyard hearth</h3>
+                <p>
+                  A sheltered square of green at the centre of it all — fire
+                  outside, fountain running, benches that catch the last of the
+                  sun.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="deck__nav">
+            <button
+              class="deck__btn"
+              id="deckPrev"
+              aria-label="Previous advantage"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M19 12H5m0 0 6-6m-6 6 6 6" />
+              </svg>
+            </button>
+            <span class="frac" id="deckCounter"
+              ><b>01</b><span>/ 05</span></span
+            >
+            <button class="deck__btn" id="deckNext" aria-label="Next advantage">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M5 12h14m0 0-6-6m6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= FITNESS ======================= -->
+      <section class="section sheet fitness" id="fitness">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>The club floor</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">A fitness club with</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in">a <em>25-metre pool</em></span></span
+                >
+              </h2>
+            </div>
+            <p class="lead" data-reveal>
+              Residents only, never crowded. Down one flight, and the day
+              arranges itself around what your body asked for.
+            </p>
+          </div>
+
+          <div class="fit-row">
+            <figure class="media-frame fit-row__media" data-plx-img>
+              <img
+                src="assets/img/pool.jpg"
+                alt="The 25-metre, three-lane pool in soft underwater light"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <span class="kicker kicker--bare fit-idx" data-reveal
+                >01 — Water</span
+              >
+              <h3 data-reveal>Three lanes of morning</h3>
+              <p data-reveal>
+                Twenty-five metres at a steadied 27 degrees, light dissolving
+                the lane lines. Fast lengths before work or a slow float after —
+                the water doesn't mind which.
+              </p>
+            </div>
+          </div>
+
+          <div class="fit-row">
+            <figure class="media-frame fit-row__media" data-plx-img>
+              <img
+                src="assets/img/sauna.jpg"
+                alt="The cedar sauna with hot stones"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <span class="kicker kicker--bare fit-idx" data-reveal
+                >02 — Steam</span
+              >
+              <h3 data-reveal>Cedar, steam, silence</h3>
+              <p data-reveal>
+                The scent of warm wood and the crack of stones taking water. A
+                sauna and hammam ran the way a spa hotel runs them — minus the
+                lobby music.
+              </p>
+            </div>
+          </div>
+
+          <div class="fit-row">
+            <figure class="media-frame fit-row__media" data-plx-img>
+              <img
+                src="assets/img/gym.jpg"
+                alt="The strength hall with smart training equipment"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <span class="kicker kicker--bare fit-idx" data-reveal
+                >03 — Strength</span
+              >
+              <h3 data-reveal>Machines that learn you</h3>
+              <p data-reveal>
+                Smart resistance frames, cable crossovers, platforms chalked and
+                ready. The equipment remembers your settings so your warm-up
+                stays a warm-up.
+              </p>
+            </div>
+          </div>
+
+          <div class="fit-row">
+            <figure class="media-frame fit-row__media" data-plx-img>
+              <img
+                src="assets/img/boxing.jpg"
+                alt="Leather bags in the boxing studio"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <span class="kicker kicker--bare fit-idx" data-reveal
+                >04 — Fight</span
+              >
+              <h3 data-reveal>The boxing room</h3>
+              <p data-reveal>
+                Balanced leather bags, wraps on the shelf, a ring of light on
+                dark floor. Some evenings ask for eight quiet rounds; the room
+                provides.
+              </p>
+            </div>
+          </div>
+
+          <div class="fit-row">
+            <figure class="media-frame fit-row__media" data-plx-img>
+              <img
+                src="assets/img/yoga.jpg"
+                alt="The yoga studio in soft light"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <span class="kicker kicker--bare fit-idx" data-reveal
+                >05 — Balance</span
+              >
+              <h3 data-reveal>The yoga room</h3>
+              <p data-reveal>
+                Low light, a voice that doesn't hurry, and the long exhale the
+                day forgot to take. Mats live here; you just arrive.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= INFRASTRUCTURE ======================= -->
+      <section class="section sheet" id="infrastructure">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>Ground floor, well spent</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">Everything downstairs</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in"
+                    >is <em>worth the lift ride</em></span
+                  ></span
+                >
+              </h2>
+            </div>
+            <span class="frac" data-reveal id="infraCounter"
+              ><b>01</b><span>/ 03</span></span
+            >
+          </div>
+
+          <div
+            class="hslider infra__shell"
+            id="infraSlider"
+            data-cursor="Drag"
+            data-reveal
+          >
+            <div class="hslider__track">
+              <article class="hslider__slide tech__slide">
+                <figure class="media-frame" data-instant>
+                  <img
+                    src="assets/img/restaurant.jpg"
+                    alt="The Capital restaurant and bar"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="hslider__slide-body">
+                  <h3>The Capital — restaurant &amp; bar</h3>
+                  <p>
+                    Signature cooking, a wine wall with its own opinions, and a
+                    bar that stays open exactly as long as the conversation
+                    deserves.
+                  </p>
+                </div>
+              </article>
+              <article class="hslider__slide tech__slide">
+                <figure class="media-frame" data-instant>
+                  <img
+                    src="assets/img/salon.jpg"
+                    alt="The beauty rooms"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="hslider__slide-body">
+                  <h3>Aurelia beauty rooms</h3>
+                  <p>
+                    Colour, cuts, quiet facials and the kind of blow-dry that
+                    survives weather. Book from the house app; be downstairs in
+                    four minutes.
+                  </p>
+                </div>
+              </article>
+              <article class="hslider__slide tech__slide">
+                <figure class="media-frame" data-instant>
+                  <img
+                    src="assets/img/grooming.jpg"
+                    alt="The pet parlour"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="hslider__slide-body">
+                  <h3>The pet parlour — spa &amp; grooming</h3>
+                  <p>
+                    Trim, bath, blow-dry and a bow if the patient allows it.
+                    Your four-legged resident is on the membership list too.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="hslider__bar"><i id="infraBar"></i></div>
+          </div>
+
+          <p
+            class="lead"
+            style="margin-top: clamp(40px, 4.6vw, 70px)"
+            data-reveal
+          >
+            Below them all, the courtyard: a sculptural fountain throwing spray
+            on hot days, lindens overhead, and benches positioned where the
+            evening sun actually lands.
+          </p>
+        </div>
+      </section>
+
+      <!-- ======================= PARK (poster under) ======================= -->
+      <div class="poster" id="parkPoster" aria-hidden="true">
+        <img src="assets/img/park-1.jpg" alt="" loading="lazy" />
+      </div>
+      <section class="section sheet" id="park">
+        <div class="container">
+          <div class="park__grid">
+            <div>
+              <p class="kicker" data-reveal>The park</p>
+              <h2 class="title" data-split style="margin: 22px 0 28px">
+                <span class="rl"
+                  ><span class="rl-in">A private park of</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in"><em>2.4 acres</em></span></span
+                >
+              </h2>
+              <p class="lead" data-reveal>
+                Maples from old German nurseries, birch already taller than the
+                fence, and paths that loop the way thoughts do. Birdsong handles
+                the acoustics; the gates keep it private.
+              </p>
+              <p class="lead" data-reveal style="margin-top: 20px">
+                Morning runners get the long loop, readers get the west lawn,
+                children get the hill — everyone keeps their own appointment
+                with the weather.
+              </p>
+            </div>
+            <div class="park__collage" data-reveal>
+              <figure class="media-frame" data-plx-img>
+                <img
+                  src="assets/img/park-1.jpg"
+                  alt="The maple alley of the private park"
+                  loading="lazy"
+                />
+              </figure>
+              <figure class="media-frame" data-plx-img>
+                <img
+                  src="assets/img/park-2.jpg"
+                  alt="The fountain garden in evening light"
+                  loading="lazy"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= RESIDENCES ======================= -->
+      <section class="section sheet residences" id="residences">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>The residences</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">Rooms that behave</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in">like <em>good hosts</em></span></span
+                >
+              </h2>
+            </div>
+            <p class="lead" data-reveal>
+              Sixty-four layouts were argued over; sixteen survived. Finishes
+              are chosen, not tolerated — and every plan fits a proper sofa, not
+              a showroom apology.
+            </p>
+          </div>
+
+          <div
+            class="plan-tabs"
+            role="tablist"
+            aria-label="Residence types"
+            data-reveal
+          >
+            <button class="is-active" role="tab" data-plan="studio">
+              Studios
+            </button>
+            <button role="tab" data-plan="one">1-bedroom</button>
+            <button role="tab" data-plan="two">2-bedroom</button>
+            <button role="tab" data-plan="three">3-bedroom</button>
+            <button role="tab" data-plan="terrace">Terraced</button>
+            <button role="tab" data-plan="pent">Penthouse</button>
+          </div>
+
+          <div class="plan__grid">
+            <div class="plan__stage" data-reveal>
+              <!-- STUDIO -->
+              <svg
+                class="plan-fig is-active"
+                data-plan="studio"
+                viewBox="0 0 400 320"
+                role="img"
+                aria-label="Studio floor plan"
+              >
+                <rect
+                  class="room"
+                  x="30"
+                  y="30"
+                  width="340"
+                  height="260"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="30"
+                  width="220"
+                  height="170"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="250"
+                  y="30"
+                  width="120"
+                  height="110"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="250"
+                  y="140"
+                  width="120"
+                  height="60"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="30"
+                  y="200"
+                  width="120"
+                  height="90"
+                  rx="4"
+                />
+                <line class="dim" x1="30" y1="308" x2="370" y2="308" />
+                <text class="big" x="70" y="122">Living · sleep</text>
+                <text x="282" y="90">Kitchen</text>
+                <text x="278" y="176">Bath</text>
+                <text x="52" y="250">Hall</text>
+                <text x="320" y="64">·</text>
+              </svg>
+              <!-- ONE -->
+              <svg
+                class="plan-fig"
+                data-plan="one"
+                viewBox="0 0 400 320"
+                role="img"
+                aria-label="One bedroom floor plan"
+              >
+                <rect
+                  class="room"
+                  x="30"
+                  y="30"
+                  width="340"
+                  height="260"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="30"
+                  width="190"
+                  height="150"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="180"
+                  width="190"
+                  height="110"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="220"
+                  y="30"
+                  width="150"
+                  height="110"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="220"
+                  y="140"
+                  width="150"
+                  height="80"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="220"
+                  y="220"
+                  width="150"
+                  height="70"
+                  rx="4"
+                />
+                <line class="dim" x1="30" y1="308" x2="370" y2="308" />
+                <text class="big" x="62" y="112">Living</text>
+                <text class="big" x="66" y="242">Bedroom</text>
+                <text x="258" y="90">Kitchen</text>
+                <text x="262" y="186">Bath</text>
+                <text x="258" y="260">Dressing</text>
+              </svg>
+              <!-- TWO -->
+              <svg
+                class="plan-fig"
+                data-plan="two"
+                viewBox="0 0 400 320"
+                role="img"
+                aria-label="Two bedroom floor plan"
+              >
+                <rect
+                  class="room"
+                  x="30"
+                  y="30"
+                  width="340"
+                  height="260"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="30"
+                  width="180"
+                  height="140"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="170"
+                  width="130"
+                  height="120"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="160"
+                  y="170"
+                  width="120"
+                  height="120"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="210"
+                  y="30"
+                  width="160"
+                  height="140"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="280"
+                  y="170"
+                  width="90"
+                  height="120"
+                  rx="4"
+                />
+                <line class="dim" x1="30" y1="308" x2="370" y2="308" />
+                <text class="big" x="58" y="106">Living</text>
+                <text class="big" x="52" y="238">Bed 1</text>
+                <text class="big" x="182" y="238">Bed 2</text>
+                <text x="244" y="106">Kitchen · dining</text>
+                <text x="306" y="236">Bath</text>
+              </svg>
+              <!-- THREE -->
+              <svg
+                class="plan-fig"
+                data-plan="three"
+                viewBox="0 0 400 320"
+                role="img"
+                aria-label="Three bedroom floor plan"
+              >
+                <rect
+                  class="room"
+                  x="30"
+                  y="30"
+                  width="340"
+                  height="260"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="30"
+                  width="170"
+                  height="130"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="160"
+                  width="130"
+                  height="130"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="160"
+                  y="160"
+                  width="110"
+                  height="130"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="270"
+                  y="170"
+                  width="100"
+                  height="120"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="200"
+                  y="30"
+                  width="170"
+                  height="110"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="270"
+                  y="140"
+                  width="100"
+                  height="30"
+                  rx="4"
+                />
+                <line class="dim" x1="30" y1="308" x2="370" y2="308" />
+                <text class="big" x="54" y="102">Living</text>
+                <text class="big" x="52" y="230">Bed 1</text>
+                <text class="big" x="182" y="230">Bed 2</text>
+                <text x="292" y="238">Study</text>
+                <text x="238" y="90">Kitchen</text>
+              </svg>
+              <!-- TERRACE -->
+              <svg
+                class="plan-fig"
+                data-plan="terrace"
+                viewBox="0 0 400 320"
+                role="img"
+                aria-label="Terraced residence floor plan"
+              >
+                <rect
+                  class="room"
+                  x="30"
+                  y="60"
+                  width="250"
+                  height="230"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="60"
+                  width="150"
+                  height="130"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="190"
+                  width="120"
+                  height="100"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="180"
+                  y="60"
+                  width="100"
+                  height="130"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="150"
+                  y="190"
+                  width="130"
+                  height="100"
+                  rx="4"
+                />
+                <path
+                  class="room room--gold"
+                  d="M280 60 h90 v230 h-90 z"
+                  stroke-dasharray="6 4"
+                />
+                <line class="dim" x1="30" y1="308" x2="370" y2="308" />
+                <text class="big" x="56" y="130">Living</text>
+                <text class="big" x="52" y="246">Bed</text>
+                <text x="200" y="130">Kitchen</text>
+                <text x="176" y="246">Bath · hall</text>
+                <text x="296" y="180">Terrace</text>
+              </svg>
+              <!-- PENTHOUSE -->
+              <svg
+                class="plan-fig"
+                data-plan="pent"
+                viewBox="0 0 400 320"
+                role="img"
+                aria-label="Penthouse floor plan"
+              >
+                <rect
+                  class="room"
+                  x="30"
+                  y="30"
+                  width="340"
+                  height="190"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="30"
+                  y="30"
+                  width="200"
+                  height="190"
+                  rx="4"
+                />
+                <rect
+                  class="room room--gold"
+                  x="230"
+                  y="30"
+                  width="140"
+                  height="95"
+                  rx="4"
+                />
+                <rect
+                  class="room"
+                  x="230"
+                  y="125"
+                  width="140"
+                  height="95"
+                  rx="4"
+                />
+                <path
+                  class="room room--gold"
+                  d="M30 220 h340 v50 h-340 z"
+                  stroke-dasharray="6 4"
+                />
+                <rect
+                  class="room"
+                  x="60"
+                  y="220"
+                  width="90"
+                  height="50"
+                  rx="4"
+                />
+                <line class="dim" x1="30" y1="300" x2="370" y2="300" />
+                <text class="big" x="70" y="132">Gallery living</text>
+                <text class="big" x="248" y="84">Suite</text>
+                <text x="262" y="178">Study · bath</text>
+                <text x="240" y="250">Sky terrace</text>
+                <text x="82" y="250">Atrium</text>
+              </svg>
+            </div>
+
+            <div class="plan__meta" data-reveal>
+              <h3 id="planName">Studios</h3>
+              <p class="area" id="planArea">28 – 34 m²</p>
+              <ul class="plan__specs" id="planSpecs">
+                <li><span>Floor-to-ceiling glass</span><span>3.1 m</span></li>
+                <li><span>Kitchen</span><span>Integrated, stone top</span></li>
+                <li><span>View</span><span>Courtyard or river</span></li>
+                <li>
+                  <span>Finishing</span><span>Full, furniture-ready</span>
+                </li>
+              </ul>
+              <div class="plan__terms">
+                <b>Mortgage from 4.9%</b>
+                <b>0% instalments · 24 mo</b>
+                <b>Trade-in</b>
+              </div>
+              <a class="btn" href="#contact"
+                ><span>Request the price list</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M5 12h14m0 0-6-6m6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= TECH & SERVICES ======================= -->
+      <section class="section sheet" id="technology">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>Technology &amp; service</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">Clever where it counts,</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in"><em>invisible</em> elsewhere</span></span
+                >
+              </h2>
+            </div>
+            <span class="frac" data-reveal id="techCounter"
+              ><b>01</b><span>/ 03</span></span
+            >
+          </div>
+
+          <div class="hslider" id="techSlider" data-cursor="Drag" data-reveal>
+            <div class="hslider__track">
+              <article class="hslider__slide tech__slide">
+                <figure class="media-frame" data-instant>
+                  <img
+                    src="assets/img/elevator.jpg"
+                    alt="The brass-lined lift hall"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="hslider__slide-body">
+                  <h3>The lift that knows you're home</h3>
+                  <p>
+                    Your entry fob announces you at the gate; by the time the
+                    door closes behind you, a car is waiting with your floor
+                    already lit.
+                  </p>
+                </div>
+              </article>
+              <article class="hslider__slide tech__slide">
+                <figure class="media-frame" data-instant>
+                  <img
+                    src="assets/img/cowork.jpg"
+                    alt="The building control room"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="hslider__slide-body">
+                  <h3>Atlas — the house keeps its own books</h3>
+                  <p>
+                    Cameras, climate and engineering report to one control room.
+                    If a pipe so much as thinks about misbehaving, someone knows
+                    before you do.
+                  </p>
+                </div>
+              </article>
+              <article class="hslider__slide tech__slide">
+                <figure class="media-frame" data-instant>
+                  <img
+                    src="assets/img/concierge.jpg"
+                    alt="Bellman service"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="hslider__slide-body">
+                  <h3>Bellman service, seven days</h3>
+                  <p>
+                    Boxes unpacked, registration paperwork walked through, the
+                    first picture hung straight. Move in like you've lived here
+                    for years.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="hslider__bar"><i id="techBar"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= PENTHOUSES (poster under) ======================= -->
+      <div class="poster" id="pentPoster" aria-hidden="true">
+        <img src="assets/img/pent-hero.jpg" alt="" loading="lazy" />
+      </div>
+      <section class="section sheet" id="penthouses">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker" data-reveal>The top of the house</p>
+              <h2 class="title" data-split style="margin-top: 22px">
+                <span class="rl"
+                  ><span class="rl-in">Penthouses under</span></span
+                >
+                <span class="rl"
+                  ><span class="rl-in"><em>a glass sky</em></span></span
+                >
+              </h2>
+            </div>
+            <p class="lead" data-reveal>
+              Climb to the top, where the horizon gets wider and the stars get
+              closer. The last floors were drawn last — the architects saved the
+              best light for them.
+            </p>
+          </div>
+
+          <div class="penthouse__stats">
+            <div class="stat" data-reveal>
+              <b>4.6<sup>m</sup></b
+              ><span>Ceiling height</span>
+            </div>
+            <div class="stat" data-reveal data-delay="120">
+              <b>3.4<sup>m</sup></b
+              ><span>Glazing height</span>
+            </div>
+            <div class="stat" data-reveal data-delay="240">
+              <b>270<sup>°</sup></b
+              ><span>Skyline panorama</span>
+            </div>
+          </div>
+
+          <div class="penthouse__terrace">
+            <figure class="media-frame" data-plx-img>
+              <img
+                src="assets/img/pent-terrace.jpg"
+                alt="Private penthouse terrace above the evening city"
+                loading="lazy"
+              />
+            </figure>
+            <div>
+              <h3
+                class="arch__block title"
+                data-reveal
+                style="font-size: clamp(30px, 3.4vw, 52px)"
+              >
+                Private terraces
+              </h3>
+              <p class="lead" data-reveal style="margin-top: 18px">
+                Not a balcony — a second house in the open air. Plant a garden
+                up here, host dinners above the weather, or keep it empty but
+                for two chairs and the sunset schedule.
+              </p>
+              <p class="lead" data-reveal style="margin-top: 18px">
+                Sunbeams land through the glass roof at 17:40 in June. We
+                checked. Some evenings the whole sky rehearses its colours for
+                you first.
+              </p>
+              <a
+                class="btn"
+                href="#contact"
+                style="margin-top: 34px"
+                data-reveal
+                ><span>Enquire about penthouses</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                >
+                  <path d="M5 12h14m0 0-6-6m6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= CONTACT ======================= -->
+      <section class="section sheet contact" id="contact">
+        <div class="container">
+          <div class="contact__grid">
+            <div>
+              <p class="kicker" data-reveal>Private viewings</p>
+              <h2 class="title" data-split style="margin: 22px 0 40px">
+                <span class="rl"><span class="rl-in">See it from</span></span>
+                <span class="rl"
+                  ><span class="rl-in"><em>above</em></span></span
+                >
+              </h2>
+
+              <form class="form" id="tourForm" data-reveal novalidate>
+                <div class="field">
+                  <input
+                    type="text"
+                    id="fName"
+                    placeholder=" "
+                    autocomplete="name"
+                    required
+                  />
+                  <label for="fName">Your name</label>
+                </div>
+                <div class="field">
+                  <input
+                    type="tel"
+                    id="fPhone"
+                    placeholder=" "
+                    autocomplete="tel"
+                    required
+                  />
+                  <label for="fPhone">Phone or messenger</label>
+                </div>
+                <button class="btn btn--solid" type="submit">
+                  <span>Book a private viewing</span>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  >
+                    <path d="M5 12h14m0 0-6-6m6 6-6 6" />
+                  </svg>
+                </button>
+                <p class="small-note">
+                  We reply within the hour, 9:00–21:00. No scripts, no pressure
+                  — a person answers.
+                </p>
+              </form>
+              <div class="form__ok" id="formOk" role="status">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+                <p>
+                  Thank you — the sales studio has your request. Expect a call
+                  shortly.
+                </p>
+              </div>
+            </div>
+
+            <aside class="contact__aside" data-reveal>
+              <ul>
+                <li>
+                  <h4>Sales studio</h4>
+                  <a href="tel:+12125550147">+1 212 555 0147</a>
+                </li>
+                <li>
+                  <h4>Email</h4>
+                  <a href="mailto:hello@aurelia.house">hello@aurelia.house</a>
+                </li>
+                <li>
+                  <h4>Address</h4>
+                  <p>
+                    1 Riverside Quay — the bronze doors<br />by the fountain.
+                    Daily 9:00–21:00.
+                  </p>
+                </li>
+              </ul>
+              <p class="small-note contact__map-note">
+                Visiting by car? Guest parking sits under the courtyard — take
+                the middle gate and follow the brass lanterns.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================= FOOTER ======================= -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a class="brand" href="#top" aria-label="Aurelia House">
+              <svg
+                class="brand__mark"
+                viewBox="0 0 32 32"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M6 27V14L16 5l10 9v13h-6.5v-9h-7v9H6Z"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                />
+              </svg>
+              <span class="brand__text">Aurelia<b>&nbsp;House</b></span>
+            </a>
+            <p>
+              Three quiet towers on the river — private residences with
+              hotel-grade calm. A demonstration template by Aurelia Development.
+            </p>
+          </div>
+          <div>
+            <h4>The house</h4>
+            <nav class="footer__nav">
+              <a href="#about">About</a>
+              <a href="#location">Location</a>
+              <a href="#architecture">Architecture</a>
+              <a href="#gallery">Gallery</a>
+            </nav>
+          </div>
+          <div>
+            <h4>Living here</h4>
+            <nav class="footer__nav">
+              <a href="#fitness">Fitness club</a>
+              <a href="#park">The park</a>
+              <a href="#residences">Residences</a>
+              <a href="#penthouses">Penthouses</a>
+            </nav>
+          </div>
+          <div>
+            <h4>Contacts</h4>
+            <nav class="footer__nav">
+              <a href="tel:+12125550147">+1 212 555 0147</a>
+              <a href="mailto:hello@aurelia.house">hello@aurelia.house</a>
+              <a href="#contact">Book a viewing</a>
+              <a href="#" data-modal="offers">Payment plans</a>
+            </nav>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© 2026 Aurelia Development. All rights reserved.</span>
+          <a href="#">Privacy &amp; cookies</a>
+          <span>Photography shot on site</span>
+          <a class="to-top" href="#top"
+            >Back to the top
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+            >
+              <path d="M12 19V5m0 0-6 6m6-6 6 6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ======================= MODALS ======================= -->
+    <!-- video -->
+    <div
+      class="modal"
+      id="modal-video"
+      role="dialog"
+      aria-modal="true"
+      aria-label="About the project — film"
+    >
+      <div class="modal__panel">
+        <h3 class="modal__title">About the project</h3>
+        <p class="small-note">
+          Three minutes with the architects, the river and the reasoning.
+        </p>
+        <div class="video-frame">
+          <video
+            id="promoVideo"
+            controls
+            playsinline
+            preload="none"
+            poster="assets/img/hero.jpg"
+          >
+            <source src="assets/video/aurelia-film.mp4" type="video/mp4" />
+          </video>
+          <div class="video-frame__fallback" id="videoFallback" hidden>
+            <p>
+              The film isn't in this folder yet. Drop your file at
+              <code>assets/video/aurelia-film.mp4</code> and this frame will
+              play it automatically.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="modal__close" data-close aria-label="Close">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+        >
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- offers -->
+    <div
+      class="modal"
+      id="modal-offers"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Payment plans"
+    >
+      <div class="modal__panel">
+        <h3 class="modal__title">Ways to move in</h3>
+        <p class="small-note">
+          Three honest routes — the sales studio will walk you through the
+          numbers.
+        </p>
+        <div class="offer-grid">
+          <article class="offer">
+            <b>0%</b>
+            <h4>Instalments</h4>
+            <p>
+              Spread the price across 24 months at zero interest. First payment
+              20%, the rest in calm, even steps.
+            </p>
+          </article>
+          <article class="offer">
+            <b>4.9%</b>
+            <h4>Mortgage</h4>
+            <p>
+              Partner banks hold a rate for Aurelia buyers. Pre-approval usually
+              takes a single afternoon — tea included.
+            </p>
+          </article>
+          <article class="offer">
+            <b>1:1</b>
+            <h4>Trade-in</h4>
+            <p>
+              Bring your current apartment to the table. We value it fairly and
+              handle the whole exchange within a month.
+            </p>
+          </article>
+        </div>
+        <a class="btn" href="#contact" data-close-link style="margin-top: 36px"
+          ><span>Discuss with the studio</span></a
+        >
+      </div>
+      <button class="modal__close" data-close aria-label="Close">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+        >
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- gallery -->
+    <div
+      class="modal modal--gallery"
+      id="modal-gallery"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Gallery"
+    >
+      <div class="modal__panel">
+        <div class="gal">
+          <div class="gal__stage" id="galStage">
+            <figure class="is-active">
+              <img src="assets/img/hero.jpg" alt="The towers at dusk" />
+            </figure>
+            <figure>
+              <img src="assets/img/lobby.jpg" alt="The grand lobby" />
+            </figure>
+            <figure>
+              <img src="assets/img/about.jpg" alt="Courtyard at golden hour" />
+            </figure>
+            <figure>
+              <img src="assets/img/pool.jpg" alt="The 25-metre pool" />
+            </figure>
+            <figure>
+              <img src="assets/img/courtyard.jpg" alt="Courtyard hearth" />
+            </figure>
+            <figure>
+              <img src="assets/img/park-1.jpg" alt="Maple alley" />
+            </figure>
+            <figure>
+              <img src="assets/img/park-2.jpg" alt="Fountain garden" />
+            </figure>
+            <figure>
+              <img
+                src="assets/img/restaurant.jpg"
+                alt="The Capital restaurant"
+              />
+            </figure>
+            <figure>
+              <img src="assets/img/apt-hero.jpg" alt="Residence interior" />
+            </figure>
+            <figure>
+              <img
+                src="assets/img/pent-hero.jpg"
+                alt="Penthouse living under glass"
+              />
+            </figure>
+            <figure>
+              <img src="assets/img/pent-terrace.jpg" alt="Penthouse terrace" />
+            </figure>
+          </div>
+          <div class="gal__btns">
+            <button
+              class="deck__btn"
+              id="galPrev"
+              aria-label="Previous photograph"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M19 12H5m0 0 6-6m-6 6 6 6" />
+              </svg>
+            </button>
+            <button class="deck__btn" id="galNext" aria-label="Next photograph">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+              >
+                <path d="M5 12h14m0 0-6-6m6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+          <div class="gal__caption">
+            <span class="frac" id="galCounter"><b>01</b><span>/ 11</span></span>
+            <p id="galText">
+              The towers at dusk — bronze, glass and the last of the light.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="modal__close" data-close aria-label="Close gallery">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+        >
+          <path d="M6 6l12 12M18 6 6 18" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- ======================= COOKIES ======================= -->
+    <div class="cookies" id="cookies" role="dialog" aria-label="Cookie notice">
+      <p>
+        This site quietly collects <a href="#">cookies</a> — mostly so the map
+        loads faster and the pictures remember you.
+      </p>
+      <button class="btn btn--solid" id="cookiesAccept">
+        <span>Accept</span>
+      </button>
+    </div>
+
+    <!-- ======================= ROTATE NOTE ======================= -->
+    <div class="rotate-note" aria-hidden="true">
+      <div>
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.4"
+        >
+          <rect x="7" y="3" width="10" height="18" rx="2.5" />
+          <path d="M11 18.5h2" />
+        </svg>
+        <p>
+          Please turn your phone upright —<br />the view is better this way.
+        </p>
+      </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
