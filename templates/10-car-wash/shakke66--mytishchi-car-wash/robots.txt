@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://gruzovayamoika.com/sitemap.xml
+
+Host: https://gruzovayamoika.com

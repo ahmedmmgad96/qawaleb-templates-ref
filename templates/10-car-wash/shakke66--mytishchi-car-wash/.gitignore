@@ -1,0 +1,41 @@
+# Internal project artifacts
+.superpowers/
+docs/
+pricelist.csv
+
+# Unused source images
+89a578688ccceb0b78c84ea7b9dcd4ad.webp
+wpor5727mrblf4dkx31cydzgiakrcfdb.webp
+
+# Source media excluded from the public release
+36-bi-7264b.webp
+myworks2.webp
+myworks3.webp
+shinomontazh-dlya-gruzovyix-avtomobilej-44-22.webp
+favicon.png
+
+# Secrets and runtime data
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+state.json
+
+# Dependencies, caches, and build output
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+.pytest_cache/
+.playwright-mcp/
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Автомойка и шиномонтаж в Мытищах — грузовые и легковые</title>
+  <meta name="description" content="Профессиональная мойка и шиномонтаж грузовых и легковых автомобилей в Мытищах. Работаем круглосуточно. Заключаем договоры с юридическими лицами.">
+  <link rel="icon" href="logo.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero" aria-label="Автомойка и шиномонтаж — на главную">
+        <img src="logo.webp" alt="Автомойка и шиномонтаж в Мытищах">
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Основная навигация">
+        <a href="#about" data-menu-close>О нас</a>
+        <a href="#services" data-menu-close>Услуги</a>
+        <a href="#advantages" data-menu-close>Почему мы</a>
+        <a href="#gallery" data-menu-close>Работы</a>
+        <a href="#contact" data-menu-close>Контакты</a>
+        <a href="dogovor.html" data-menu-close>Для автопарков</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="button button--primary" type="button" data-dialog-open="#phoneDialog" aria-label="Выбрать номер телефона">
+          +7 (925) 541-39-30
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-controls="siteNav" aria-expanded="false" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="hero" id="hero">
+      <div class="hero-background" aria-hidden="true">
+        <img src="avtomoika.webp" alt="">
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy" data-reveal>
+          <span class="status-badge">Работаем 24/7</span>
+          <p class="eyebrow">Мойка и шиномонтаж в Мытищах</p>
+          <h1>Мойка и шиномонтаж для любой техники</h1>
+          <p class="hero-lead">Профессиональная мойка и шиномонтаж грузовых и легковых автомобилей. Круглосуточно, без выходных и перерывов.</p>
+
+          <div class="hero-actions">
+            <button class="button button--primary" type="button" data-dialog-open="#phoneDialog">Позвонить</button>
+            <a class="button button--light" href="#services">Смотреть цены</a>
+          </div>
+
+          <div class="hero-facts" aria-label="Основные возможности">
+            <div class="hero-fact">
+              <strong>Легковые + грузовые</strong>
+              <span>Обслуживаем автомобили разных габаритов</span>
+            </div>
+            <div class="hero-fact">
+              <strong>Мойка + шиномонтаж</strong>
+              <span>Два направления в одном месте</span>
+            </div>
+            <div class="hero-fact">
+              <strong>Физлица + автопарки</strong>
+              <span>Наличные, карта и безналичный расчёт</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-side" data-reveal aria-label="Адрес автомойки">
+          <div>
+            <p class="hero-side-label">Адрес</p>
+            <address class="hero-address">г. Мытищи, 159-й проезд, вл4с1</address>
+          </div>
+          <div>
+            <p class="hero-side-label">Маршрут</p>
+            <a href="https://yandex.ru/maps/-/CTuymH9g" target="_blank" rel="noopener noreferrer">Открыть в Яндекс.Картах</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Коротко о сервисе">
+      <div class="container">
+        <div class="quick-facts" data-reveal>
+          <div class="quick-fact">
+            <strong>24/7</strong>
+            <span>Круглосуточно, без выходных</span>
+          </div>
+          <div class="quick-fact">
+            <strong>Любая техника</strong>
+            <span>От легковых автомобилей до фур и спецтехники</span>
+          </div>
+          <div class="quick-fact">
+            <strong>Без очереди</strong>
+            <span>Предварительная запись по телефону</span>
+          </div>
+          <div class="quick-fact">
+            <strong>Удобная оплата</strong>
+            <span>Наличные, карта и безналичный расчёт</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="services">
+      <div class="container">
+        <header class="section-header section-header--split" data-reveal>
+          <div>
+            <p class="section-kicker">Услуги и цены</p>
+            <h2>Прайс без скрытых категорий</h2>
+          </div>
+          <p class="section-intro">Откройте нужный тип техники, чтобы посмотреть все сохранённые варианты мойки и цены.</p>
+        </header>
+
+        <div class="services-grid">
+          <details class="service-details" data-reveal>
+            <summary>
+              <h3 class="service-title">Мойка грузовых автомобилей</h3>
+              <span class="service-start-price">от 1 300 ₽</span>
+            </summary>
+            <div class="service-body">
+              <dl class="price-list">
+                <div class="price-row"><dt>Мойка фуры (Европеец) п/п рефрижератор</dt><dd>от 1 700 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (Европеец) п/п рефрижератор — С водой</dt><dd>1 700 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (Европеец) п/п рефрижератор — С шампунем и щетками</dt><dd>2 800 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (Европеец) п/п тент</dt><dd>от 1 700 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (Европеец) п/п тент — С водой</dt><dd>1 700 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (Европеец) п/п тент — С шампунем и щетками</dt><dd>2 800 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (Американец)</dt><dd>от 2 000 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (Американец) — С водой</dt><dd>2 000 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (Американец) — С шампунем и щетками</dt><dd>3 000 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (сдвоенная)</dt><dd>от 2 000 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (сдвоенная) — С водой</dt><dd>2 000 ₽</dd></div>
+                <div class="price-row"><dt>Мойка фуры (сдвоенная) — С шампунем и щетками</dt><dd>3 000 ₽</dd></div>
+                <div class="price-row"><dt>Мойка тягача (Американец)</dt><dd>от 1 500 ₽</dd></div>
+                <div class="price-row"><dt>Мойка тягача (Американец) — С водой</dt><dd>1 500 ₽</dd></div>
+                <div class="price-row"><dt>Мойка тягача (Американец) — С шампунем и щетками</dt><dd>2 000 ₽</dd></div>
+                <div class="price-row"><dt>Мойка тягача (Европеец)</dt><dd>от 1 300 ₽</dd></div>
+                <div class="price-row"><dt>Мойка тягача (Европеец) — С водой</dt><dd>1 300 ₽</dd></div>
+                <div class="price-row"><dt>Мойка тягача (Европеец) — С шампунем и щетками</dt><dd>1 800 ₽</dd></div>
+                <div class="price-row"><dt>Тягач + полуприцеп (шалыга)</dt><dd>от 2 200 ₽</dd></div>
+                <div class="price-row"><dt>Тягач + полуприцеп (шалыга) — С водой</dt><dd>2 200 ₽</dd></div>
+                <div class="price-row"><dt>Тягач + полуприцеп (шалыга) — С шампунем и щетками</dt><dd>3 000 ₽</dd></div>
+                <div class="price-row"><dt>Мойка внутри кунга с химией</dt><dd>от 1 000 ₽</dd></div>
+                <div class="price-row"><dt>Мойка внутри кунга без химии</dt><dd>от 700 ₽</dd></div>
+              </dl>
+            </div>
+          </details>
+
+          <details class="service-details" data-reveal>
+            <summary>
+              <h3 class="service-title">Мойка легковых автомобилей</h3>
+              <span class="service-start-price">от 300 ₽</span>
+            </summary>
+            <div class="service-body">
+              <dl class="price-list">
+                <div class="price-row"><dt>Седан</dt><dd>от 300 ₽</dd></div>
+                <div class="price-row"><dt>Седан — С водой</dt><dd>300 ₽</dd></div>
+                <div class="price-row"><dt>Седан — С шампунем</dt><dd>500 ₽</dd></div>
+                <div class="price-row"><dt>Седан — Комплекс</dt><dd>1 200 ₽</dd></div>
+                <div class="price-row"><dt>Кроссовер / паркетник</dt><dd>от 400 ₽</dd></div>
+                <div class="price-row"><dt>Кроссовер / паркетник — С водой</dt><dd>400 ₽</dd></div>
+                <div class="price-row"><dt>Кроссовер / паркетник — С шампунем</dt><dd>650 ₽</dd></div>
+                <div class="price-row"><dt>Кроссовер / паркетник — Комплекс</dt><dd>1 300 ₽</dd></div>
+                <div class="price-row"><dt>Джип / внедорожник</dt><dd>от 500 ₽</dd></div>
+                <div class="price-row"><dt>Джип / внедорожник — С водой</dt><dd>500 ₽</dd></div>
+                <div class="price-row"><dt>Джип / внедорожник — С шампунем</dt><dd>750 ₽</dd></div>
+                <div class="price-row"><dt>Джип / внедорожник — Комплекс</dt><dd>1 400 ₽</dd></div>
+                <div class="price-row"><dt>Минивэн</dt><dd>от 600 ₽</dd></div>
+                <div class="price-row"><dt>Минивэн — С водой</dt><dd>600 ₽</dd></div>
+                <div class="price-row"><dt>Минивэн — С шампунем</dt><dd>800 ₽</dd></div>
+                <div class="price-row"><dt>Минивэн — Комплекс</dt><dd>1 800 ₽</dd></div>
+              </dl>
+            </div>
+          </details>
+
+          <details class="service-details" data-reveal>
+            <summary>
+              <h3 class="service-title">Мойка до 3,5 тн (Газели и т.п.)</h3>
+              <span class="service-start-price">от 400 ₽</span>
+            </summary>
+            <div class="service-body">
+              <dl class="price-list">
+                <div class="price-row"><dt>Газель 3,0 м</dt><dd>от 400 ₽</dd></div>
+                <div class="price-row"><dt>Газель 3,0 м — С водой</dt><dd>400 ₽</dd></div>
+                <div class="price-row"><dt>Газель 3,0 м — С шампунем и щетками</dt><dd>800 ₽</dd></div>
+                <div class="price-row"><dt>Газель 4,0 м</dt><dd>от 500 ₽</dd></div>
+                <div class="price-row"><dt>Газель 4,0 м — С водой</dt><dd>500 ₽</dd></div>
+                <div class="price-row"><dt>Газель 4,0 м — С шампунем и щетками</dt><dd>1 000 ₽</dd></div>
+                <div class="price-row"><dt>Газель 5,0 м</dt><dd>от 600 ₽</dd></div>
+                <div class="price-row"><dt>Газель 5,0 м — С водой</dt><dd>600 ₽</dd></div>
+                <div class="price-row"><dt>Газель 5,0 м — С шампунем и щетками</dt><dd>1 000 ₽</dd></div>
+                <div class="price-row"><dt>Газель 6,0 м</dt><dd>от 800 ₽</dd></div>
+                <div class="price-row"><dt>Газель 6,0 м — С водой</dt><dd>800 ₽</dd></div>
+                <div class="price-row"><dt>Газель 6,0 м — С шампунем и щетками</dt><dd>1 200 ₽</dd></div>
+                <div class="price-row"><dt>Зил «Бычок», Валдай</dt><dd>от 1 000 ₽</dd></div>
+                <div class="price-row"><dt>Зил «Бычок», Валдай — С водой</dt><dd>1 000 ₽</dd></div>
+                <div class="price-row"><dt>Зил «Бычок», Валдай — С шампунем и щетками</dt><dd>1 600 ₽</dd></div>
+                <div class="price-row"><dt>Хендай 3,5 тн</dt><dd>от 700 ₽</dd></div>
+                <div class="price-row"><dt>Хендай 3,5 тн — С водой</dt><dd>700 ₽</dd></div>
+                <div class="price-row"><dt>Хендай 3,5 тн — С шампунем и щетками</dt><dd>1 000 ₽</dd></div>
+              </dl>
+            </div>
+          </details>
+
+          <details class="service-details" data-reveal>
+            <summary>
+              <h3 class="service-title">Мойка автобусов</h3>
+              <span class="service-start-price">от 600 ₽</span>
+            </summary>
+            <div class="service-body">
+              <dl class="price-list">
+                <div class="price-row"><dt>Автобус типа «ПАЗ»</dt><dd>от 600 ₽</dd></div>
+                <div class="price-row"><dt>Автобус типа «ПАЗ» — С водой</dt><dd>600 ₽</dd></div>
+                <div class="price-row"><dt>Автобус типа «ПАЗ» — С шампунем и щетками</dt><dd>1 200 ₽</dd></div>
+                <div class="price-row"><dt>Туристический автобус</dt><dd>от 1 200 ₽</dd></div>
+                <div class="price-row"><dt>Туристический автобус — С водой</dt><dd>1 200 ₽</dd></div>
+                <div class="price-row"><dt>Туристический автобус — С шампунем и щетками</dt><dd>1 800 ₽</dd></div>
+              </dl>
+            </div>
+          </details>
+
+          <details class="service-details" data-reveal>
+            <summary>
+              <h3 class="service-title">Спецтехника и самосвалы</h3>
+              <span class="service-start-price">от 1 200 ₽</span>
+            </summary>
+            <div class="service-body">
+              <dl class="price-list">
+                <div class="price-row"><dt>Автокран</dt><dd>от 2 000 ₽</dd></div>
+                <div class="price-row"><dt>Автокран — С водой</dt><dd>2 000 ₽</dd></div>
+                <div class="price-row"><dt>Автокран — С шампунем и щетками</dt><dd>2 700 ₽</dd></div>
+                <div class="price-row"><dt>JCB без подтеков масла</dt><dd>от 2 100 ₽</dd></div>
+                <div class="price-row"><dt>JCB без подтеков масла — С водой</dt><dd>2 100 ₽</dd></div>
+                <div class="price-row"><dt>JCB без подтеков масла — С шампунем и щетками</dt><dd>2 500 ₽</dd></div>
+                <div class="price-row"><dt>JCB с подтеками масла</dt><dd>от 4 000 ₽</dd></div>
+                <div class="price-row"><dt>JCB с подтеками масла — С водой</dt><dd>4 000 ₽</dd></div>
+                <div class="price-row"><dt>JCB с подтеками масла — С шампунем и щетками</dt><dd>5 000 ₽</dd></div>
+                <div class="price-row"><dt>Самосвал 3-х осный</dt><dd>от 1 200 ₽</dd></div>
+                <div class="price-row"><dt>Самосвал 3-х осный — С водой</dt><dd>1 200 ₽</dd></div>
+                <div class="price-row"><dt>Самосвал 3-х осный — С шампунем и щетками</dt><dd>1 600 ₽</dd></div>
+                <div class="price-row"><dt>Самосвал 4-х осный</dt><dd>от 1 300 ₽</dd></div>
+                <div class="price-row"><dt>Самосвал 4-х осный — С водой</dt><dd>1 300 ₽</dd></div>
+                <div class="price-row"><dt>Самосвал 4-х осный — С шампунем и щетками</dt><dd>1 800 ₽</dd></div>
+                <div class="price-row"><dt>Самосвал полуприцеп</dt><dd>от 2 200 ₽</dd></div>
+                <div class="price-row"><dt>Самосвал полуприцеп — С водой</dt><dd>2 200 ₽</dd></div>
+                <div class="price-row"><dt>Самосвал полуприцеп — С шампунем и щетками</dt><dd>3 000 ₽</dd></div>
+              </dl>
+            </div>
+          </details>
+
+          <details class="service-details" data-reveal>
+            <summary>
+              <h3 class="service-title">Бензовозы и автоцистерны</h3>
+              <span class="service-start-price">от 1 300 ₽</span>
+            </summary>
+            <div class="service-body">
+              <dl class="price-list">
+                <div class="price-row"><dt>Бензовоз ГАЗ / ЗиЛ</dt><dd>от 1 300 ₽</dd></div>
+                <div class="price-row"><dt>Бензовоз ГАЗ / ЗиЛ — С водой</dt><dd>1 300 ₽</dd></div>
+                <div class="price-row"><dt>Бензовоз ГАЗ / ЗиЛ — С шампунем и щетками</dt><dd>2 000 ₽</dd></div>
+                <div class="price-row"><dt>Бензовоз полуприцеп</dt><dd>от 2 000 ₽</dd></div>
+                <div class="price-row"><dt>Бензовоз полуприцеп — С водой</dt><dd>2 000 ₽</dd></div>
+                <div class="price-row"><dt>Бензовоз полуприцеп — С шампунем и щетками</dt><dd>3 000 ₽</dd></div>
+                <div class="price-row"><dt>Тягач + бочка (кузов)</dt><dd>от 1 700 ₽</dd></div>
+                <div class="price-row"><dt>Тягач + бочка (кузов) — С водой</dt><dd>1 700 ₽</dd></div>
+                <div class="price-row"><dt>Тягач + бочка (кузов) — С шампунем и щетками</dt><dd>2 700 ₽</dd></div>
+                <div class="price-row"><dt>Мойка внутри бочки с химией</dt><dd>от 3 300 ₽</dd></div>
+                <div class="price-row"><dt>Мойка внутри бочки без химии</dt><dd>от 2 200 ₽</dd></div>
+              </dl>
+            </div>
+          </details>
+        </div>
+
+        <p class="price-note" data-reveal>Полный прайс доступен в исходной таблице.</p>
+        <a class="button button--primary" href="https://docs.google.com/spreadsheets/d/1Rys46E11-FDDDjGCiZIdKAbFFHw60_kg/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Открыть полный прайс-лист</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="split-story" data-reveal>
+          <figure class="story-media">
+            <img src="avtomoika.webp" alt="Мойка легкового автомобиля в боксе" loading="lazy">
+          </figure>
+          <div class="story-copy">
+            <p class="eyebrow">О мойке</p>
+            <h2>Легковые, грузовые и автопарки — в одном месте</h2>
+            <p>Мы предоставляем полный комплекс услуг по мойке и шиномонтажу грузовых и легковых автомобилей в Мытищах. Работаем круглосуточно, без выходных и перерывов.</p>
+            <ul class="story-points">
+              <li>Размер въездных ворот и помещение позволяют обслуживать практически все виды техники — от легковых автомобилей до фур и спецтехники.</li>
+              <li>Для юридических лиц заключаем договоры на обслуживание автопарка.</li>
+              <li>По договору работаем только по безналичному расчёту с постоплатой.</li>
+            </ul>
+            <a class="button button--primary" href="dogovor.html">Условия для автопарков</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">Как проходит обслуживание</p>
+          <h2>Три понятных шага</h2>
+          <p class="section-intro">Запись помогает приехать ко времени, а без записи можно заехать круглосуточно.</p>
+        </header>
+
+        <ol class="process-list" data-reveal>
+          <li class="process-step">
+            <span class="process-marker" aria-hidden="true"></span>
+            <h3>Позвонили</h3>
+            <p>Уточняем тип техники, выбранные услуги и удобное время.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-marker" aria-hidden="true"></span>
+            <h3>Приехали</h3>
+            <p>Принимаем автомобиль по записи или в порядке живой очереди.</p>
+          </li>
+          <li class="process-step">
+            <span class="process-marker" aria-hidden="true"></span>
+            <h3>Забрали чистую машину</h3>
+            <p>Мастер смены проверяет качество мойки перед выдачей.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="advantages">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">Почему мы</p>
+          <h2>Сервис, рассчитанный на дорогу</h2>
+        </header>
+
+        <div class="benefits-list" data-reveal>
+          <article class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <h3>Качество</h3>
+            <p>Более 5 лет опыта. Качество мойки каждого автомобиля оценивается мастером смены.</p>
+          </article>
+          <article class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+            <h3>Без очередей</h3>
+            <p>Предварительная запись по телефону. Не успеваете — позвоните, задержимся и дождёмся.</p>
+          </article>
+          <article class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20"></path></svg>
+            <h3>Любые способы оплаты</h3>
+            <p>Для физлиц доступны наличные и карта. Обслуживание юрлиц по договору — строго по безналичному расчёту.</p>
+          </article>
+          <article class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            <h3>Круглосуточно</h3>
+            <p>Работаем 24/7, без выходных, перерывов и праздничных дней. Приезжайте в любое время.</p>
+          </article>
+          <article class="benefit-item">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 16V8h13l5 5v3"></path><circle cx="7" cy="17" r="2"></circle><circle cx="18" cy="17" r="2"></circle></svg>
+            <h3>Любая техника</h3>
+            <p>Габариты ворот и размер мойки позволяют обслуживать любые виды автомобилей.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="comfort">
+      <div class="container">
+        <div class="cafe-layout" data-reveal>
+          <div class="cafe-copy">
+            <p class="eyebrow">Комфорт на территории</p>
+            <h2>Пока мы моем — вы отдыхаете</h2>
+            <p>На территории мойки есть кафе с домашней едой. Можно записаться по телефону и приехать ко времени — без ожидания.</p>
+            <p class="lead">Предъявителю листовки предоставляется купон на скидку 50% на бизнес-ланч. Скидка действует при оплате услуги грузовой автомойки.</p>
+            <button class="button button--dark" type="button" data-dialog-open="#phoneDialog">Записаться по телефону</button>
+          </div>
+          <figure class="cafe-media">
+            <img src="myworks4.webp" alt="Автомобиль в просторном моечном боксе" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ink" id="gallery">
+      <div class="container">
+        <header class="section-header section-header--split" data-reveal>
+          <div>
+            <p class="section-kicker">Фотогалерея</p>
+            <h2>Наша работа</h2>
+          </div>
+          <p class="section-intro">Реальные фотографии автомобилей во время и после обслуживания.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" data-gallery-item data-full="myworks.webp" data-caption="Мойка легкового автомобиля" aria-label="Открыть фото: мойка легкового автомобиля" data-reveal>
+            <img src="myworks.webp" alt="Легковой автомобиль во время мойки" loading="lazy">
+          </button>
+          <button class="gallery-item" type="button" data-gallery-item data-full="avtomoika.webp" data-caption="Бесконтактная мойка кузова" aria-label="Открыть фото: бесконтактная мойка кузова" data-reveal>
+            <img src="avtomoika.webp" alt="Бесконтактная мойка легкового автомобиля" loading="lazy">
+          </button>
+          <button class="gallery-item" type="button" data-gallery-item data-full="myworks4.webp" data-caption="Автомобиль в моечном боксе" aria-label="Открыть фото: автомобиль в моечном боксе" data-reveal>
+            <img src="myworks4.webp" alt="Автомобиль в моечном боксе" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">Отзывы</p>
+          <h2>Что говорят наши клиенты</h2>
+        </header>
+
+        <div class="reviews-grid">
+          <article class="review-card" data-reveal>
+            <p class="review-stars" aria-label="Пять звёзд">★★★★★</p>
+            <blockquote>«Ребята очень внимательны ко всему, в дополнение бесплатно почистили лобовое стекло от остатков насекомых. Спасибо за отличную работу!»</blockquote>
+            <p class="review-author">Клиент · грузовой автомобиль</p>
+          </article>
+          <article class="review-card" data-reveal>
+            <p class="review-stars" aria-label="Пять звёзд">★★★★★</p>
+            <blockquote>«Помыли фуру после дальнего рейса всего за 40 минут! Классный сервис и хорошие профессионалы.»</blockquote>
+            <p class="review-author">Клиент · магистральный тягач</p>
+          </article>
+          <article class="review-card" data-reveal>
+            <p class="review-stars" aria-label="Пять звёзд">★★★★★</p>
+            <blockquote>«Давно мою все свои машины на этой мойке. Быстро и недорого. Отдельное спасибо команде за то, что постоянно следит за качеством!»</blockquote>
+            <p class="review-author">Постоянный клиент</p>
+          </article>
+          <article class="review-card" data-reveal>
+            <p class="review-stars" aria-label="Пять звёзд">★★★★★</p>
+            <blockquote>«Остался очень доволен ценой и качеством автомойки. Быстро и качественно. Практически никогда не бывает очередей!»</blockquote>
+            <p class="review-author">Клиент · легковой автомобиль</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" id="faq">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">Вопросы</p>
+          <h2>Часто задаваемые вопросы</h2>
+        </header>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item">
+            <summary>Нужна ли предварительная запись?</summary>
+            <div class="faq-answer"><p>Нет, можно приехать без записи. Но если хотите гарантированно без ожидания — позвоните и запишитесь на удобное время.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Сколько времени занимает мойка?</summary>
+            <div class="faq-answer"><p>Легковой автомобиль — от 20 минут. Грузовик/фура — от 40 минут. Время зависит от степени загрязнения и типа услуг.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Какие формы оплаты принимаете?</summary>
+            <div class="faq-answer"><p>Для физических лиц — наличные или карта. С юридическими лицами заключаем договоры исключительно по безналичному расчёту (постоплата за истекший месяц).</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Работаете ли вы в праздники?</summary>
+            <div class="faq-answer"><p>Да, мы работаем круглосуточно, 7 дней в неделю, включая все праздничные дни. Приезжайте в любое удобное время.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Можно ли помыть спецтехнику больших габаритов?</summary>
+            <div class="faq-answer"><p>Да. Размеры въездных ворот и помещение мойки позволяют обслуживать практически все виды техники, включая автокраны и фуры-американцы.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <p class="section-kicker">Контакты</p>
+          <h2>Приезжайте в любое время</h2>
+        </header>
+
+        <div class="contact-layout" data-reveal>
+          <div class="contact-copy">
+            <p class="eyebrow">Мытищи · 24/7</p>
+            <h3>Мойка и шиномонтаж без выходных</h3>
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-label">Адрес</span>
+                <span class="contact-value">г. Мытищи, 159-й проезд, вл4с1</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Время</span>
+                <span class="contact-value">Круглосуточно, без перерывов и выходных</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Телефоны</span>
+                <span class="contact-value"><a href="tel:+79255413930">+7 (925) 541-39-30</a><br><a href="tel:+79154583075">+7 (915) 458-30-75</a></span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Email</span>
+                <span class="contact-value"><a href="mailto:anoxa72@mail.ru">anoxa72@mail.ru</a></span>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <button class="button button--primary" type="button" data-dialog-open="#phoneDialog">Позвонить</button>
+              <a class="button button--light" href="https://yandex.ru/maps/-/CTuymH9g" target="_blank" rel="noopener noreferrer">Построить маршрут</a>
+            </div>
+          </div>
+
+          <div class="contact-map">
+            <iframe src="https://yandex.ru/map-widget/v1/-/CTuymH9g" title="Автомойка и шиномонтаж на карте" loading="lazy" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-logo" href="#hero" aria-label="Наверх">
+            <img src="logo.webp" alt="Автомойка и шиномонтаж в Мытищах">
+          </a>
+          <p>Круглосуточная мойка и шиномонтаж для легковых автомобилей, грузовиков, автобусов и спецтехники.</p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Навигация</h2>
+          <nav class="footer-links" aria-label="Навигация в подвале">
+            <a href="#services">Услуги и цены</a>
+            <a href="#advantages">Почему мы</a>
+            <a href="#gallery">Работы</a>
+            <a href="#faq">Вопросы</a>
+            <a href="dogovor.html">Договор для автопарка</a>
+          </nav>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Контакты</h2>
+          <div class="footer-contacts">
+            <a href="tel:+79255413930">+7 (925) 541-39-30</a>
+            <a href="tel:+79154583075">+7 (915) 458-30-75</a>
+            <a href="mailto:anoxa72@mail.ru">anoxa72@mail.ru</a>
+            <a href="https://yandex.ru/maps/-/CTuymH9g" target="_blank" rel="noopener noreferrer">г. Мытищи, 159-й проезд, вл4с1</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Автомойка и шиномонтаж в Мытищах</p>
+        <a href="dogovor.html">Обслуживание юридических лиц</a>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-actions" aria-label="Быстрые действия">
+    <button class="button button--primary mobile-action" type="button" data-dialog-open="#phoneDialog">Позвонить</button>
+    <a class="button button--dark mobile-action" href="https://yandex.ru/maps/-/CTuymH9g" target="_blank" rel="noopener noreferrer">Маршрут</a>
+  </nav>
+
+  <dialog class="site-dialog phone-dialog" id="phoneDialog" aria-labelledby="phoneDialogTitle">
+    <form class="dialog-shell" method="dialog">
+      <button class="dialog-close" type="submit" data-dialog-close aria-label="Закрыть окно">×</button>
+      <p class="eyebrow">Мы на связи круглосуточно</p>
+      <h2 class="dialog-title" id="phoneDialogTitle">Позвонить нам</h2>
+      <div class="dialog-phone-list">
+        <a class="dialog-phone" href="tel:+79255413930">+7 (925) 541-39-30</a>
+        <a class="dialog-phone" href="tel:+79154583075">+7 (915) 458-30-75</a>
+      </div>
+      <div class="dialog-actions">
+        <button class="button button--secondary" type="submit" data-dialog-close>Отмена</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="gallery-dialog" id="galleryDialog" aria-label="Просмотр фотографий">
+    <div class="lightbox-shell">
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Закрыть фотографию">×</button>
+      <div class="lightbox-media">
+        <img src="myworks.webp" alt="Легковой автомобиль во время мойки">
+      </div>
+      <div class="lightbox-controls">
+        <button class="lightbox-control lightbox-prev" type="button" data-gallery-prev aria-label="Предыдущая фотография">←</button>
+        <button class="lightbox-control lightbox-next" type="button" data-gallery-next aria-label="Следующая фотография">→</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
